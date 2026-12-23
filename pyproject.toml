@@ -9,7 +9,7 @@ description = "Offline password strength analyzer (CLI + Python library): entrop
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Umer Hashmi" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 classifiers = ["Programming Language :: Python :: 3", "Topic :: Security"]
 
 [project.optional-dependencies]
